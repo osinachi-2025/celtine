@@ -1,0 +1,128 @@
+/* Fade-in from right animation */
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Fade-in from left animation */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Fade-in from top animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade-in from bottom animation */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Zoom in animation */
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Bounce in animation */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fade-in-section {
+  opacity: 0;
+}
+
+.fade-in-section.is-visible {
+  animation: fadeInRight 0.8s ease-out forwards;
+}
+
+/* Alternative animation styles */
+.fade-in-section.fade-in-left.is-visible {
+  animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.fade-in-section.fade-in-up.is-visible {
+  animation: fadeInUp cubic-bezier(.24,.82,.73,.24) ease-in forwards;
+}
+
+.fade-in-section.fade-in-down.is-visible {
+  animation: fadeInDown 0.8s ease-out forwards;
+}
+
+.fade-in-section.zoom-in.is-visible {
+  animation: zoomIn 0.8s ease-in-out forwards;
+}
+
+.fade-in-section.bounce-in.is-visible {
+  animation: bounceIn 0.5s ease-out forwards;
+}
+
+.fade-in-section:nth-child(1).is-visible {
+  animation-delay: 0s;
+}
+
+.fade-in-section:nth-child(2).is-visible {
+  animation-delay: 0.2s;
+}
+
+.fade-in-section:nth-child(3).is-visible {
+  animation-delay: 0.4s;
+}
+
+.fade-in-section:nth-child(4).is-visible {
+  animation-delay: 0.6s;
+}
+
+.fade-in-section:nth-child(5).is-visible {
+  animation-delay: 0.8s;
+}
+
+.fade-in-section:nth-child(n+6).is-visible {
+  animation-delay: 1s;
+}
